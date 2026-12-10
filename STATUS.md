@@ -12622,3 +12622,28 @@ and 1,127 distinct digests.
 The final detached seasonal parity test and NSE cutover test both passed.
 The full workspace nextest run on the same head passed all 1,522 selected
 tests. The GitHub quality job was in progress when this review was filed.
+
+## 2026-12-10 UTC — SGX securities 2027 forward calendar review
+
+The detached review of [exchange-hours-rs PR #431](https://github.com/SharurTrading/exchange-hours-rs/pull/431#pullrequestreview-6290226283)
+at `c5bde9c2533c14ea79ea18c66fe435a3582d9ca1` confirmed the runtime dates,
+phases, coverage through 2027-12-31, and closing condition for #401. The
+review found a first-weekday test using January 4, 2028 instead of January 3,
+an inherited description incorporating Trade at Close into the Closing
+Routine, and a missing record of the forward-date confirmation. Those
+corrections were pushed as `df89b2d19f50e515a68981342f72744a1c88d1f5`.
+
+An independent parse of the [SGX and MOM captures](holidays/raw/equities/sgx_securities/2027-2026-12-10/)
+matched eight weekday closures including February 8, three half days, and
+four gazetted holiday dates on the ordinary closed weekend grid. The table
+has 106 rows. The Closing Routine ends at 12:06 SGT and Trade at Close
+ends at 12:16 SGT. A fresh SGX response reproduced the saved digest, and
+the current MOM public-holidays page and gazette confirmed the dates.
+
+The original head passed 1,521 optimized workspace Nextest tests with all
+features and targets, every other quality gate, and the verifier for
+3,425 Documents rows across 63 files and 1,129 distinct digests. Changing
+February 8 from a closure to a half day failed the intended public test.
+The mutation was restored. The corrected head passed 85 targeted tests
+covering SGX, publication-horizon refusal, and the schedule documentation
+fences.
