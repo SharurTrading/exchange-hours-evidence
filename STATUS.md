@@ -12647,3 +12647,22 @@ February 8 from a closure to a half day failed the intended public test.
 The mutation was restored. The corrected head passed 85 targeted tests
 covering SGX, publication-horizon refusal, and the schedule documentation
 fences.
+
+## 2026-12-10 UTC — B3, NZX, Euronext and TSX forward-calendar review
+
+The [detached review of exchange-hours-rs PR #432](https://github.com/SharurTrading/exchange-hours-rs/pull/432#pullrequestreview-6290259160)
+at `0151937ad66c96965f36142454d2003e7a32e9e2` requested changes. The review
+recomputed 37 changed trade-date decisions from seven SHA-256-verified
+operator artifacts. The original head passed all 1,523 optimized Nextest
+tests, and the verifier matched 3,433 Documents rows to 1,134 distinct
+digests. Changing B3's 12:45 close to 12:46 failed the intended test. The
+mutation was restored.
+
+The review found omitted TSX 13:00–13:05 conditional auction availability
+and Euronext FCE and FTI 07:30–08:00 call phases, including their normal
+profiles. The Brussels and Lisbon status still described historical
+withholdings, the Paris evidence still called the venue dormant and said
+its holiday tables were absent, and the B3 2027 artifact path was wrong.
+The repair at `8bdc68a8a000ff81bc7938d685cb68ada726f69a` passed 38 affected
+tests in the author worktree. Independent approval of the repair head is
+a separate review.
