@@ -12669,3 +12669,5 @@ a separate review.
 The follow-on commit `13c766a9cfc1e04210eeacd320a20e45d4f1bd02` restores the
 existing `Partial / executable` ledger label. All 74 schedule documentation
 tests passed with that label.
+The final repair head also passed all 1,523 optimized workspace Nextest
+tests, the remaining verification chain and the evidence verifier.
