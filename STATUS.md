@@ -12666,3 +12666,6 @@ its holiday tables were absent, and the B3 2027 artifact path was wrong.
 The repair at `8bdc68a8a000ff81bc7938d685cb68ada726f69a` passed 38 affected
 tests in the author worktree. Independent approval of the repair head is
 a separate review.
+The follow-on commit `13c766a9cfc1e04210eeacd320a20e45d4f1bd02` restores the
+existing `Partial / executable` ledger label. All 74 schedule documentation
+tests passed with that label.
