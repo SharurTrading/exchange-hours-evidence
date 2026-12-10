@@ -12671,3 +12671,23 @@ existing `Partial / executable` ledger label. All 74 schedule documentation
 tests passed with that label.
 The final repair head also passed all 1,523 optimized workspace Nextest
 tests, the remaining verification chain and the evidence verifier.
+
+## 2026-12-10 UTC — Nasdaq overnight session review
+
+The [detached review of exchange-hours-rs PR #433](https://github.com/SharurTrading/exchange-hours-rs/pull/433#pullrequestreview-6290344393)
+at `d429b086b6b04efeb04872d1bf916de3d038d1d8` found no merge blockers.
+The [rollout captures](normal-weeks/nasdaq-night-session-2026-12-10/)
+on evidence main at `c688470daf26a64dfb732e9ab0df3675dc787e87` establish a
+December 6 launch at 21:00 ET, a 03:55 matching close and cancellation,
+and a 04:00 pre-market restart. The launch is December 7 at 02:00 UTC.
+The overnight session follows the next trade date. The two abbreviated
+dates with incomplete phase hours remain tracked in exchange-hours-rs
+#418.
+
+The locked optimized workspace suite passed all 1,521 Nextest tests with
+all features and targets. The OANDA and historical coverage regressions
+and the Nasdaq closure and adjacent-date refusal tests passed. The
+remaining quality gates passed, and the verifier matched 3,428
+Documents rows across 63 files to 1,132 distinct digests. Moving the
+overnight close from 03:55 to 03:56 failed its public bounds assertion.
+The restored test passed.
