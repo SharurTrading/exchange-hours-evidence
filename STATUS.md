@@ -12701,3 +12701,22 @@ remaining quality gates passed, and the verifier matched 3,428
 Documents rows across 63 files to 1,132 distinct digests. Moving the
 overnight close from 03:55 to 03:56 failed its public bounds assertion.
 The restored test passed.
+
+## 2026-12-10 UTC — Nasdaq historical abbreviated-session review
+
+The [independent review of exchange-hours-rs PR #435](https://github.com/SharurTrading/exchange-hours-rs/pull/435#pullrequestreview-6290461907)
+at `e6cc599310d2235f6eefd605703be7258f2274a0` requested changes. The
+2011-11-25 caller-overlay fixture still asserted a 13:00 ET built-in daily
+close, which the supported 17:00 ET extended endpoint supersedes. The full
+locked optimized workspace suite ran 1,519 tests, with the one fixture
+failure and 1,518 passes.
+
+An independent parse of 15 operator alerts and the normal-week rule filing
+confirmed 13:00 ET regular and 17:00 ET extended closes, with the sourced
+07:00 and 04:00 ET pre-market openings in their respective eras. The 13 new
+[alert captures](holidays/raw/nyse-nasdaq/nasdaq/early-closes-2026-12-10/)
+matched their digests. The evidence verifier covered 3,436 Documents rows
+across 63 files and 1,140 distinct digests. The ancillary verification chain
+passed. Moving the historical shared 17:00 endpoint to 16:59 failed the
+public bounds assertion. The mutation was restored and all nine selected
+Nasdaq venue tests passed.
