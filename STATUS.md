@@ -12672,6 +12672,16 @@ tests passed with that label.
 The final repair head also passed all 1,523 optimized workspace Nextest
 tests, the remaining verification chain and the evidence verifier.
 
+The [independent recheck](https://github.com/SharurTrading/exchange-hours-rs/pull/432#pullrequestreview-6290383268)
+of exact head `13c766a9cfc1e04210eeacd320a20e45d4f1bd02` found no merge
+blockers. TMX notice 2026-058 supports the conditional 13:00–13:05
+closing-auction envelope. The Euronext timetable places the 07:30–08:00
+call in a shared column and gives FTI and FCE a 14:00 half-day matching
+close. The repaired documents and B3 capture path matched the retained
+sources. The detached recheck passed all 131 selected tests. Removing
+the TSX auction block failed the public Christmas Eve assertion. The
+mutation was restored, and both review threads were resolved.
+
 ## 2026-12-10 UTC — Nasdaq overnight session review
 
 The [detached review of exchange-hours-rs PR #433](https://github.com/SharurTrading/exchange-hours-rs/pull/433#pullrequestreview-6290344393)
