@@ -12622,3 +12622,82 @@ and 1,127 distinct digests.
 The final detached seasonal parity test and NSE cutover test both passed.
 The full workspace nextest run on the same head passed all 1,522 selected
 tests. The GitHub quality job was in progress when this review was filed.
+
+## 2026-12-10 UTC — SGX securities 2027 forward calendar review
+
+The detached review of [exchange-hours-rs PR #431](https://github.com/SharurTrading/exchange-hours-rs/pull/431#pullrequestreview-6290226283)
+at `c5bde9c2533c14ea79ea18c66fe435a3582d9ca1` confirmed the runtime dates,
+phases, coverage through 2027-12-31, and closing condition for #401. The
+review found a first-weekday test using January 4, 2028 instead of January 3,
+an inherited description incorporating Trade at Close into the Closing
+Routine, and a missing record of the forward-date confirmation. Those
+corrections were pushed as `df89b2d19f50e515a68981342f72744a1c88d1f5`.
+
+An independent parse of the [SGX and MOM captures](holidays/raw/equities/sgx_securities/2027-2026-12-10/)
+matched eight weekday closures including February 8, three half days, and
+four gazetted holiday dates on the ordinary closed weekend grid. The table
+has 106 rows. The Closing Routine ends at 12:06 SGT and Trade at Close
+ends at 12:16 SGT. A fresh SGX response reproduced the saved digest, and
+the current MOM public-holidays page and gazette confirmed the dates.
+
+The original head passed 1,521 optimized workspace Nextest tests with all
+features and targets, every other quality gate, and the verifier for
+3,425 Documents rows across 63 files and 1,129 distinct digests. Changing
+February 8 from a closure to a half day failed the intended public test.
+The mutation was restored. The corrected head passed 85 targeted tests
+covering SGX, publication-horizon refusal, and the schedule documentation
+fences.
+
+## 2026-12-10 UTC — B3, NZX, Euronext and TSX forward-calendar review
+
+The [detached review of exchange-hours-rs PR #432](https://github.com/SharurTrading/exchange-hours-rs/pull/432#pullrequestreview-6290259160)
+at `0151937ad66c96965f36142454d2003e7a32e9e2` requested changes. The review
+recomputed 37 changed trade-date decisions from seven SHA-256-verified
+operator artifacts. The original head passed all 1,523 optimized Nextest
+tests, and the verifier matched 3,433 Documents rows to 1,134 distinct
+digests. Changing B3's 12:45 close to 12:46 failed the intended test. The
+mutation was restored.
+
+The review found omitted TSX 13:00–13:05 conditional auction availability
+and Euronext FCE and FTI 07:30–08:00 call phases, including their normal
+profiles. The Brussels and Lisbon status still described historical
+withholdings, the Paris evidence still called the venue dormant and said
+its holiday tables were absent, and the B3 2027 artifact path was wrong.
+The repair at `8bdc68a8a000ff81bc7938d685cb68ada726f69a` passed 38 affected
+tests in the author worktree. Independent approval of the repair head is
+a separate review.
+The follow-on commit `13c766a9cfc1e04210eeacd320a20e45d4f1bd02` restores the
+existing `Partial / executable` ledger label. All 74 schedule documentation
+tests passed with that label.
+The final repair head also passed all 1,523 optimized workspace Nextest
+tests, the remaining verification chain and the evidence verifier.
+
+The [independent recheck](https://github.com/SharurTrading/exchange-hours-rs/pull/432#pullrequestreview-6290383268)
+of exact head `13c766a9cfc1e04210eeacd320a20e45d4f1bd02` found no merge
+blockers. TMX notice 2026-058 supports the conditional 13:00–13:05
+closing-auction envelope. The Euronext timetable places the 07:30–08:00
+call in a shared column and gives FTI and FCE a 14:00 half-day matching
+close. The repaired documents and B3 capture path matched the retained
+sources. The detached recheck passed all 131 selected tests. Removing
+the TSX auction block failed the public Christmas Eve assertion. The
+mutation was restored, and both review threads were resolved.
+
+## 2026-12-10 UTC — Nasdaq overnight session review
+
+The [detached review of exchange-hours-rs PR #433](https://github.com/SharurTrading/exchange-hours-rs/pull/433#pullrequestreview-6290344393)
+at `d429b086b6b04efeb04872d1bf916de3d038d1d8` found no merge blockers.
+The [rollout captures](normal-weeks/nasdaq-night-session-2026-12-10/)
+on evidence main at `c688470daf26a64dfb732e9ab0df3675dc787e87` establish a
+December 6 launch at 21:00 ET, a 03:55 matching close and cancellation,
+and a 04:00 pre-market restart. The launch is December 7 at 02:00 UTC.
+The overnight session follows the next trade date. The two abbreviated
+dates with incomplete phase hours remain tracked in exchange-hours-rs
+#418.
+
+The locked optimized workspace suite passed all 1,521 Nextest tests with
+all features and targets. The OANDA and historical coverage regressions
+and the Nasdaq closure and adjacent-date refusal tests passed. The
+remaining quality gates passed, and the verifier matched 3,428
+Documents rows across 63 files to 1,132 distinct digests. Moving the
+overnight close from 03:55 to 03:56 failed its public bounds assertion.
+The restored test passed.
