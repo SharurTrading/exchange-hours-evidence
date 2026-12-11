@@ -12895,3 +12895,10 @@ baseline passed. The schedule now has 263 CFE and VIX futures rows.
 The [circulars and SHA-256 manifest](holidays/raw/cfe-2011-2014-circulars-2026-12-11/INDEX.md)
 are retained here. The remaining unaudited historical spans are in
 [issue #420](https://github.com/SharurTrading/exchange-hours-rs/issues/420).
+
+The maintainer approved the backfill for the unpublished 2.0.1 release.
+The [independent release recheck](https://github.com/SharurTrading/exchange-hours-rs/pull/442#pullrequestreview-6295208336)
+passed at `9980d78f759bbfea5dc5cc44fd19f2177b4074c1`. Only the
+changelog moved the two reviewed entries into 2.0.1. The reviewer
+confirmed that all other tracked files matched the previously reviewed
+head and that the comparison links use the bare release tags.
