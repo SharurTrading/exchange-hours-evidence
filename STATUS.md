@@ -12702,6 +12702,23 @@ Documents rows across 63 files to 1,132 distinct digests. Moving the
 overnight close from 03:55 to 03:56 failed its public bounds assertion.
 The restored test passed.
 
+## 2026-12-10 UTC — CFE Thanksgiving and Memorial Day review
+
+The [detached review of exchange-hours-rs PR #434](https://github.com/SharurTrading/exchange-hours-rs/pull/434#pullrequestreview-6290473672)
+at `a6807da0084e9b6d1ffd407fb557cb36de83f1bc` found no merge blockers.
+The eight Thanksgiving notices and three Memorial Day notices retained
+under `holidays/raw/cfe-2010-2025/live/` establish Friday and Tuesday as
+the respective trade dates. The 2018–2020 Thanksgiving notices mark the
+Wednesday queue as randomized and the Thursday queue as fixed. The 2021
+notice marks both as randomized. The earlier Thanksgiving scope remains
+tracked in [exchange-hours-rs #420](https://github.com/SharurTrading/exchange-hours-rs/issues/420).
+
+The final head passed 31 targeted CFE/VIX tests and 74 schedule documentation
+tests, including the evidence-byte fence. Moving the 2018–2020 first extended
+leg's close from 10:30 to 10:31 CT failed the session bounds assertion and
+the documentation boundary check. The mutation was restored. The final
+head also corrects the VIX evidence summary identified in the initial review.
+
 ## 2026-12-10 UTC — B3 cash option-exercise session review
 
 The [independent review of exchange-hours-rs PR #436](https://github.com/SharurTrading/exchange-hours-rs/pull/436#pullrequestreview-6290501124)
