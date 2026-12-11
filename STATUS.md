@@ -12764,3 +12764,21 @@ It also checks the 13:00 regular and 17:00 extended closes and the caller's
 opening in the forward scan. The review thread is resolved. All 1,519 locked
 optimized Nextest tests passed with all features and targets, including
 the evidence digest fence. Formatting, Clippy and Rust 1.95 also passed.
+
+## 2026-12-11 UTC — Integrated forward-calendar batch review
+
+The [independent integrated-tree review](https://github.com/SharurTrading/exchange-hours-rs/pull/432#pullrequestreview-6290644589)
+of exchange-hours-rs PR #432 at `01a809030e2fad31b7bd4f9ea7f112954aa644f0`
+found no merge blockers. Comparing the conflict resolutions with their
+reviewed parents confirmed the combined changelog, Nasdaq live and
+historical ledger note, and B3 annual and exercise coverage. B3 has
+246 rows, including 220 closures, 16 scalar late opens and 10 replacements.
+The predecessor's Markdown spacing failure was fixed by the sole
+final-head change.
+
+All 1,526 optimized workspace Nextest tests passed on the final checkout
+with all features and targets. Formatting and Markdown lint passed on
+the final head, and all other static gates passed on the code-identical
+predecessor. The final evidence verifier matched 3,456 Documents rows
+across 63 files to 1,157 distinct digests on evidence main
+`f253b50bc2c20959de0fa726b859849166f352e2`.
