@@ -12813,7 +12813,7 @@ verification checks 3,494 citations across 63 files and 1,186 distinct digests.
 [Calendar pull request](https://github.com/SharurTrading/exchange-hours-rs/pull/437)
 
 - The B3 review checked the November 2025, March 2026 and November 2026
-  editions against the published quarterly and weekly option expirations.
+  editions against the published monthly and weekly option expirations.
   The two year-end weekly dates are confirmed by listed series in the
   December 5, 2025 bulletin. The January 2027 exception does not settle the
   December 30, 2026 exercise session, which returns a typed gap.
