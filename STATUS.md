@@ -12702,6 +12702,41 @@ Documents rows across 63 files to 1,132 distinct digests. Moving the
 overnight close from 03:55 to 03:56 failed its public bounds assertion.
 The restored test passed.
 
+## 2026-12-10 UTC — CFE Thanksgiving and Memorial Day review
+
+The [detached review of exchange-hours-rs PR #434](https://github.com/SharurTrading/exchange-hours-rs/pull/434#pullrequestreview-6290473672)
+at `a6807da0084e9b6d1ffd407fb557cb36de83f1bc` found no merge blockers.
+The eight Thanksgiving notices and three Memorial Day notices retained
+under `holidays/raw/cfe-2010-2025/live/` establish Friday and Tuesday as
+the respective trade dates. The 2018–2020 Thanksgiving notices mark the
+Wednesday queue as randomized and the Thursday queue as fixed. The 2021
+notice marks both as randomized. The earlier Thanksgiving scope remains
+tracked in [exchange-hours-rs #420](https://github.com/SharurTrading/exchange-hours-rs/issues/420).
+
+The final head passed 31 targeted CFE/VIX tests and 74 schedule documentation
+tests, including the evidence-byte fence. Moving the 2018–2020 first extended
+leg's close from 10:30 to 10:31 CT failed the session bounds assertion and
+the documentation boundary check. The mutation was restored. The final
+head also corrects the VIX evidence summary identified in the initial review.
+
+## 2026-12-10 UTC — B3 cash option-exercise session review
+
+The [independent review of exchange-hours-rs PR #436](https://github.com/SharurTrading/exchange-hours-rs/pull/436#pullrequestreview-6290501124)
+at `f9ef336e3d02233ad8af9170f83bf23f1d43adcd` found no merge blockers in
+the principal cash-market scope. The three [operator captures](holidays/raw/b3-exercise-2026-12-10/)
+reproduced their digests. Annex 3 gives after-market matching
+19:25–19:40 São Paulo time. The monthly calendar and weekly option terms,
+combined with the cash holiday publications, reproduce all nine dates.
+Christmas rolls to December 23 and New Year's Day rolls to December 30.
+Earlier and 2027 exercise timetables remain tracked in exchange-hours-rs
+#419.
+
+The exact head passed 84 focused tests, including the documentation and
+digest fences. Its unchanged code passed the preceding head's full 1,521
+optimized workspace tests. Moving the after-market close from 19:40 to
+19:41 failed the public bounds test on November 6; the mutation was
+restored.
+
 ## 2026-12-10 UTC — Nasdaq historical abbreviated-session review
 
 The [independent review of exchange-hours-rs PR #435](https://github.com/SharurTrading/exchange-hours-rs/pull/435#pullrequestreview-6290461907)
