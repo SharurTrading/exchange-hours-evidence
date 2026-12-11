@@ -1,0 +1,19 @@
+# LSE SETS TradElect and Millennium order admission
+
+The artifacts are verbatim Wayback replays retrieved 2026-12-11 UTC. The archived operator index calls TIS105 the January 2010 Market Configuration Matrix. TIS105 defines the 07:00 OPEN to 07:50 PMMP transition for the exhibited SETS sectors. 5PU disables participant entry in OPEN. 5HV rejects all validity types including At The Open and Good For Auction, and 5PM forbids new entry for all listed mechanism and validity combinations while allowing some deletions. MIT201 7.1 and the 2011 workbooks distinguish the Millennium Start of Trading from its 07:50 opening auction. MIT203 v7 records one pre-call rejection for mass cancellation. MIT801 issue 11 lists the pre-trading matching-engine rejection 009014, and the contemporaneous July 2015 parameters identify the 07:00–07:50 period as Pre-Trading.
+
+The 2015 workbook also gives the shortened SETS close sequence. Draft v6.8 corroborates the 12:30 closing-call start, 12:35 random uncross and 12:40 scheduled crossing end. Draft v6.8 cannot establish an effective phase change.
+
+| Document ID | Stored bytes | Original capture |
+|---|---|---|
+| `LSE-TIS105-INDEX` | [tis-technical-index-2010.html](tis-technical-index-2010.html) | [Raw replay](https://web.archive.org/web/20100913071303id_/http://www.londonstockexchange.com:80/products-and-services/technical-library/technical-specifications/technical-specifications.htm) |
+| `LSE-TIS105-JAN-2010` | [tis105-market-configuration-matrix.xls](tis105-market-configuration-matrix.xls) | [Raw replay](https://web.archive.org/web/20101007112905id_/http://www.londonstockexchange.com/products-and-services/technical-library/technical-specifications/mifidoctmarketconfigmatrix.xls) |
+| `LSE-MIT201-7.1` | [mit201-issue-7-1.pdf](mit201-issue-7-1.pdf) | [Raw replay](https://web.archive.org/web/20110201193513id_/http://www.londonstockexchange.com/products-and-services/millennium-exchange/millennium-exchange-migration/mit201v71.pdf) |
+| `LSE-MIT203-7` | [mit203-issue-7.pdf](mit203-issue-7.pdf) | [Raw replay](https://web.archive.org/web/20110201193516id_/http://www.londonstockexchange.com/products-and-services/millennium-exchange/millennium-exchange-migration/mit203v7.pdf) |
+| `LSE-MIT-PARAMETERS-V3` | [millennium-parameters-v3.xls](millennium-parameters-v3.xls) | [Raw replay](https://web.archive.org/web/20110201193500id_/http://www.londonstockexchange.com/products-and-services/millennium-exchange/millennium-exchange-migration/mitparametersversion3.xls) |
+| `LSE-MIT-PARAMETERS-2011-06` | [millennium-parameters-june-2011.xls](millennium-parameters-june-2011.xls) | [Raw replay](https://web.archive.org/web/20110626103604id_/http://www.londonstockexchange.com:80/products-and-services/trading-services/millennium-exchange-business-parameters.xls) |
+| `LSE-MIT801-11` | [mit801-issue-11.xls](mit801-issue-11.xls) | [Raw replay](https://web.archive.org/web/20150905112448id_/http://www.londonstockexchange.com/products-and-services/technical-library/millennium-exchange-technical-specifications/mit801160615.xls) |
+| `LSE-MIT-PARAMETERS-2015-07` | [millennium-parameters-july-2015.xls](millennium-parameters-july-2015.xls) | [Raw replay](https://web.archive.org/web/20150905123552id_/http://www.londonstockexchange.com/products-and-services/technical-library/millennium-exchange-technical-specifications/mitparam010715.xls) |
+| `LSE-MIT-PARAMETERS-DRAFT-6.8` | [draft-millennium-parameters-v6-8.xls](draft-millennium-parameters-v6-8.xls) | [Raw replay](https://web.archive.org/web/20191118054343id_/https://www.londonstockexchange.com/products-and-services/technical-library/millennium-exchange-technical-specifications/draftmifidiimillenniumexchangetradechobusinessparameters68.xls) |
+
+See [SHA256SUMS.txt](SHA256SUMS.txt) for the byte digests.
