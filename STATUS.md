@@ -12878,3 +12878,17 @@ The [independent recheck](https://github.com/SharurTrading/exchange-hours-rs/pul
 passed at `6b8cc4b3b873871751259a00038fcc134f766349`. The changelog entry
 moved into the 2.0.1 Fixed section. All 1,545 workspace tests and the
 remaining charter gates passed.
+
+## 2026-12-11 UTC — CFE holiday backfill from 2011–2014
+
+An independent source review compared runtime head
+`b595934cf521072e793300d26501f9151930d420` with 17 original Cboe PDFs. It
+verified the 33 new exceptions, two scalar-to-block replacements and 16
+added audited windows. It found two misstatements in the evidence prose
+for Christmas 2014 and New Year 2015. Both were corrected at
+`15dc5448c07d6d8f7dc35fa72f609699acd4eec5`. Runtime code was unchanged
+after the review. The schedule now has 263 CFE and VIX futures rows.
+
+The [circulars and SHA-256 manifest](holidays/raw/cfe-2011-2014-circulars-2026-12-11/INDEX.md)
+are retained here. The remaining unaudited historical spans are in
+[issue #420](https://github.com/SharurTrading/exchange-hours-rs/issues/420).
