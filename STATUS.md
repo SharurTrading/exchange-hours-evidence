@@ -12782,3 +12782,24 @@ the final head, and all other static gates passed on the code-identical
 predecessor. The final evidence verifier matched 3,456 Documents rows
 across 63 files to 1,157 distinct digests on evidence main
 `f253b50bc2c20959de0fa726b859849166f352e2`.
+
+## 2026-12-11 UTC — Xetra forward-calendar increment review
+
+The [independent review](https://github.com/SharurTrading/exchange-hours-rs/pull/432#pullrequestreview-6290785859)
+of exchange-hours-rs PR #432 at `76b8cfe14cda02d195d986fc719f48e42ec4c49a`
+found no merge blockers in the Xetra increment. The operator's cash-market
+page gives 20:00 CEST Extended Retail matching closes on May 6, 17 and 27,
+2027. Its rollout circular and production parameter sheet support the
+separate 22:00–22:05 Post Trading queue. The public six-date regression
+confirms that the holiday exceptions preserve the ordinary phase before
+the open and after 22:00 while ending matching at 20:00.
+
+Independent weekday filtering of the eight published 2033 entries gives
+three weekday closures and five weekend dates. The table has 168 rows,
+with coverage through 2033-12-31. The December 30, 2027 arrangement stays
+conditional pending the operator's circular. All three [source captures](holidays/raw/equities/xetra/forward-2026-12-11/)
+reproduced at evidence main `b5214d95f054cb70a6eb37e15e0ff092b77dfb52`.
+
+The exact head passed 96 focused tests, formatting and Markdown lint.
+Moving the April 15, 2033 closure to April 14 on the runtime-identical
+predecessor failed the public closure assertion. The mutation was restored.
