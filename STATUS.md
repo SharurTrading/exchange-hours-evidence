@@ -12853,3 +12853,22 @@ verification. Independent exact-head runs also covered the documentation and
 family tests. Reversible mutations moved a B3 after-market close from 19:40 to
 19:41 and the ASX SR15 regular opening from 09:59:45 to 09:59:46. The public
 boundary fences detected each mutation, and both changes were restored.
+
+## 2026-12-11 UTC — Recovered CFE holiday schedules
+
+The [independent review](https://github.com/SharurTrading/exchange-hours-rs/pull/441#pullrequestreview-6294210948)
+passed at runtime head `908a747f496588880624795ecad0654b944618df`.
+The reviewer checked the twelve original Cboe PDFs and their digests and
+recomputed all 23 affected table entries. The 19 new entries bring the
+shared CFE and VIX holiday table to 230 rows.
+
+The four 2017 snapshots agree on the annual holiday dates. The December 2019
+snapshot applies to 2019 and 2020. The review also corrected the description
+of which press releases corroborate the circulars. Both corrections are in
+the reviewed head. Moving the Monday reopen queue from 16:15 to 16:16 CT
+produced the expected public-boundary regression failure.
+
+All 1,545 workspace tests and the other charter gates passed. The
+[circulars and SHA-256 manifest](holidays/raw/cfe-2015-2017-circulars-2026-12-11/INDEX.md)
+are retained here. The earlier unaudited historical spans remain tracked in
+[issue #420](https://github.com/SharurTrading/exchange-hours-rs/issues/420).
