@@ -12803,3 +12803,53 @@ reproduced at evidence main `b5214d95f054cb70a6eb37e15e0ff092b77dfb52`.
 The exact head passed 96 focused tests, formatting and Markdown lint.
 Moving the April 15, 2033 closure to April 14 on the runtime-identical
 predecessor failed the public closure assertion. The mutation was restored.
+
+## 2026-12-11 UTC — Pre-release calendar review
+
+The independent reviews found no remaining blocker at
+`99ab740260e4b74408ba3aeb477dc027af00722e`. The candidate uses the original
+operator bytes retained through evidence commit `9b96dca`. The full Documents
+verification checks 3,494 citations across 63 files and 1,186 distinct digests.
+[Calendar pull request](https://github.com/SharurTrading/exchange-hours-rs/pull/437)
+
+- The B3 review checked the November 2025, March 2026 and November 2026
+  editions against the published quarterly and weekly option expirations.
+  The two year-end weekly dates are confirmed by listed series in the
+  December 5, 2025 bulletin. The January 2027 exception does not settle the
+  December 30, 2026 exercise session, which returns a typed gap.
+  [Timetable and January sources](https://github.com/SharurTrading/exchange-hours-evidence/pull/82),
+  [year-end listed series](https://github.com/SharurTrading/exchange-hours-evidence/pull/85)
+- The ASX review separates accepted pre-open orders from matching and classifies
+  continuous trading as regular from 09:59:45 under Service Release 15.
+  Ten historical shortened sessions use their dated operator timetables.
+  [ASX captures](https://github.com/SharurTrading/exchange-hours-evidence/pull/81)
+- The CFE review checked the Friday label, matching legs, queues and
+  order-accepting halts for the 2015–2017 Thanksgiving sessions. The
+  standalone 2016 window covers November 24–25. Seven additional Memorial Day
+  pairs assign both matching legs to Tuesday, with the regular and scheduled
+  afternoon phases supplied by the applicable era.
+  [2017 Memorial Day](https://github.com/SharurTrading/exchange-hours-evidence/pull/84),
+  [2017 Thanksgiving](https://github.com/SharurTrading/exchange-hours-evidence/pull/86),
+  [2015 Thanksgiving](https://github.com/SharurTrading/exchange-hours-evidence/pull/87),
+  [2016 Thanksgiving](https://github.com/SharurTrading/exchange-hours-evidence/pull/88)
+- The OANDA review matched all named UK groups to the retained operator table
+  and independently checked the 18:01 New York reopening, following trade
+  dates and outer coverage boundary. Five scopes extend to January 26, 2027.
+  The published Treasury CFD Thanksgiving arrangement extends that scope's
+  audit to December 23, 2026.
+  [UK publication capture](https://github.com/SharurTrading/exchange-hours-evidence/pull/78)
+- The HKEX review confirmed the July 20, 2026 17:00–03:00 HKT window for HSI,
+  HSCEI and their minis, the absence of the National Day overnight leg, and
+  the May 31, 2027 overnight assignment to June 1. Integration review
+  caught an older golden grid and an expected June-to-August difference
+  left out of the surface-agreement test. Both fixtures were reconciled with
+  the approved rule and passed independently on the exact head.
+  [HKFE circulars](https://github.com/SharurTrading/exchange-hours-evidence/pull/89)
+
+The final head passed all 1,537 optimized workspace tests, formatting,
+the embedded IANA 2026f check, the standalone profile build, Clippy,
+doctests, rustdoc, cargo-deny, Rust 1.95, Markdown lint and the full evidence
+verification. Independent exact-head runs also covered the documentation and
+family tests. Reversible mutations moved a B3 after-market close from 19:40 to
+19:41 and the ASX SR15 regular opening from 09:59:45 to 09:59:46. The public
+boundary fences detected each mutation, and both changes were restored.
