@@ -12720,3 +12720,12 @@ across 63 files and 1,140 distinct digests. The ancillary verification chain
 passed. Moving the historical shared 17:00 endpoint to 16:59 failed the
 public bounds assertion. The mutation was restored and all nine selected
 Nasdaq venue tests passed.
+
+The [2026-12-11 UTC independent recheck](https://github.com/SharurTrading/exchange-hours-rs/pull/435#pullrequestreview-6290592408)
+of repair head `6aff54565c94d6598f25be668cb8121ae1cabe28` found no remaining
+merge blockers. The repaired fixture verifies that the built-in schedule
+is open at 07:30 ET while the caller's 08:00 replacement is still closed.
+It also checks the 13:00 regular and 17:00 extended closes and the caller's
+opening in the forward scan. The review thread is resolved. All 1,519 locked
+optimized Nextest tests passed with all features and targets, including
+the evidence digest fence. Formatting, Clippy and Rust 1.95 also passed.
