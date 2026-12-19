@@ -12902,3 +12902,24 @@ passed at `9980d78f759bbfea5dc5cc44fd19f2177b4074c1`. Only the
 changelog moved the two reviewed entries into 2.0.1. The reviewer
 confirmed that all other tracked files matched the previously reviewed
 head and that the comparison links use the bare release tags.
+
+## 2026-12-19 UTC — Full served-provider horizon sweep and open-issue review
+
+Captured directly retrieved operator bytes across Coinbase Derivatives, Eurex,
+ICE Futures Europe (Gilts), ICE Futures U.S., OANDA (UK/CA/SG), SSE (2010
+reprint), US Equities (Nasdaq/NYSE), CFE, Euronext, SIX, Deutsche Boerse,
+MEFF, JPX, HKEX, SGX-ST, TSX, and B3 under
+[`reviews/2026-12-19-sweep/`](reviews/2026-12-19-sweep/INDEX.md).
+
+Key updates: Coinbase Derivatives Market Notices `26-44` and `26-44.1`
+(Christmas 2026), Eurex `tradingcalendar_2027_en.pdf` and rotated Holiday
+regulations `2027` section (Swiss-scope `2027-05-06` and `2027-05-17`
+closures), ICE Futures Europe Circular `26/087` (`00:35` UK Pre-Open effective
+`2026-07-06`), ICE Futures U.S. 2027 New Year and MLK Day notices, OANDA UK
+live hours changes (`Bonds CFDs` removed, Brent single `21:59-01:01` break,
+`XPT`/`XPD` in Metals `18:05-16:59`, `SG30` night close `04:44`) and holiday
+horizon through `2027-01-26`, SSE live 2010 annual notice reprint
+(`c_20150912_3988350.shtml`), NYSE Trader Updates confirming `nyse_arca` and
+`finra_trf_nyse` 23/5 go-live on `2026-12-06`, B3 `COTAHIST_D18122026.ZIP`
+reconfirming `2026-12-30` W5 options and appended 2028 monthly expirations, and
+JPX/HKEX/Euronext/SIX/MEFF/DB/TSX/CFE checks.
