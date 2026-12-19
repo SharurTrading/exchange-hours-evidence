@@ -12923,3 +12923,10 @@ horizon through `2027-01-26`, SSE live 2010 annual notice reprint
 `finra_trf_nyse` 23/5 go-live on `2026-12-06`, B3 `COTAHIST_D18122026.ZIP`
 reconfirming `2026-12-30` W5 options and appended 2028 monthly expirations, and
 JPX/HKEX/Euronext/SIX/MEFF/DB/TSX/CFE checks.
+
+### PR #444 adversarial review record (2026-12-19 UTC)
+
+- **PR:** `SharurTrading/exchange-hours-rs#444` (merged to `main` as `440e888`).
+- **Pass 1 (`c6dae52`, [comment](https://github.com/SharurTrading/exchange-hours-rs/pull/444#issuecomment-7859050797)):** `FAIL` — identified missing Saturday `Closed` rows (`2026-12-26`, `2027-01-02`) for `oanda_china50_cfd` and `oanda_singapore30_cfd` Friday-night legs, missing `Unsourced` rows (`2026-11-25`, `2026-12-28`, `2027-01-18`) for `oanda_brent`, stale evidence prose, and unlinked follow-ups. Independently verified all 48 sweep artifacts and 13 new document IDs via `xtask verify-evidence`, plus mutation checks.
+- **Pass 2 (`acdc961`, [comment](https://github.com/SharurTrading/exchange-hours-rs/pull/444#issuecomment-7859169578)):** `FAIL` — confirmed every data, test, rebase, and governance fix closed (including live `ExchangeCalendar` probes and mutation checks on `oanda_china50_cfd` and `eurex_smi`) and opened follow-up issues `#445`, `#446`, `#447`, and `#448`; flagged one remaining stale `Unsourced` count in `docs/evidence/oanda_brent.md:63-64` and two preamble sentences in `oanda_china50_cfd.md` / `oanda_singapore30_cfd.md`.
+- **Resolution (`c35cf0e`, [comment](https://github.com/SharurTrading/exchange-hours-rs/pull/444#issuecomment-7859187216)):** fixed the remaining prose items; `schedule_documentation` (74/74), `markdownlint-cli2@0.23.3` (0 issues), and all four GitHub CI checks (`evidence-audit`, `markdown-lint`, `msrv (1.95)`, `quality`) passed before squash merge as `440e888`.
