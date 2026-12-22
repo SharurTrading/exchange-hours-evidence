@@ -12930,3 +12930,35 @@ JPX/HKEX/Euronext/SIX/MEFF/DB/TSX/CFE checks.
 - **Pass 1 (`c6dae52`, [comment](https://github.com/SharurTrading/exchange-hours-rs/pull/444#issuecomment-7859050797)):** `FAIL` — identified missing Saturday `Closed` rows (`2026-12-26`, `2027-01-02`) for `oanda_china50_cfd` and `oanda_singapore30_cfd` Friday-night legs, missing `Unsourced` rows (`2026-11-25`, `2026-12-28`, `2027-01-18`) for `oanda_brent`, stale evidence prose, and unlinked follow-ups. Independently verified all 48 sweep artifacts and 13 new document IDs via `xtask verify-evidence`, plus mutation checks.
 - **Pass 2 (`acdc961`, [comment](https://github.com/SharurTrading/exchange-hours-rs/pull/444#issuecomment-7859169578)):** `FAIL` — confirmed every data, test, rebase, and governance fix closed (including live `ExchangeCalendar` probes and mutation checks on `oanda_china50_cfd` and `eurex_smi`) and opened follow-up issues `#445`, `#446`, `#447`, and `#448`; flagged one remaining stale `Unsourced` count in `docs/evidence/oanda_brent.md:63-64` and two preamble sentences in `oanda_china50_cfd.md` / `oanda_singapore30_cfd.md`.
 - **Resolution (`c35cf0e`, [comment](https://github.com/SharurTrading/exchange-hours-rs/pull/444#issuecomment-7859187216)):** fixed the remaining prose items; `schedule_documentation` (74/74), `markdownlint-cli2@0.23.3` (0 issues), and all four GitHub CI checks (`evidence-audit`, `markdown-lint`, `msrv (1.95)`, `quality`) passed before squash merge as `440e888`.
+
+## 2026-12-22 UTC — OANDA gold and silver crosses changed on opening day 2024-02-11
+
+The crosses' change date was open in
+[issue #332](https://github.com/SharurTrading/exchange-hours-rs/issues/332):
+OANDA's page printed them at `18:10 - 16:58` New York on 2023-06-05 and at
+`18:05 - 16:59` on 2024-02-21. Practice-service candles for all 19 crosses
+now date it. On Monday 2024-02-12 every cross quoted after 16:58:00, inside
+the earlier grid's break, so the session opened Sunday 2024-02-11 is on the
+later grid. No session opens between it and the one opened Thursday
+2024-02-08, when all 19 began at 18:10:00.
+
+Verdict: accepted as T2 for the date. The minute values stay T1, from the page.
+The earlier grid lies inside the later one, so quotes cannot prove it on their
+own; it rests on the page and on 555 evenings of first quotes at or after 18:10, with
+one exception at 18:09.
+
+The crosses are first printed by the 2021-12-14 capture. The 2021-12-08 page
+lists only `XAU/USD` and `XAG/USD`, so it does not witness them. The
+2021-12-14 page also prints impossible closes such as `16:61` for most
+crosses; `XAU/AUD`, `XAU/NZD` and `XAG/NZD` print 16:58, as the captures from
+2022-05-18 to 2023-06-05 do for all of them.
+
+Not accepted as session times: the NZD crosses quoting through their Auckland
+break from 2023-10-24 to 2024-02-10, inside the daily break on the evening of
+2024-02-12, and in a few minutes of the closed Good Friday session of
+2024-03-29. No OANDA statement explains any of them.
+
+The candle data is retained privately under OANDA's terms. Only our own
+findings are published, with the scripts that let anyone with a practice key
+repeat them. The [findings, method and
+limits](normal-weeks/oanda-metal-cross-opens-2026-12-22/INDEX.md) are here.
