@@ -12962,3 +12962,39 @@ The candle data is retained privately under OANDA's terms. Only our own
 findings are published, with the scripts that let anyone with a practice key
 repeat them. The [findings, method and
 limits](normal-weeks/oanda-metal-cross-opens-2026-12-22/INDEX.md) are here.
+
+## 2026-12-27 UTC — US equity history and operator calendar updates
+
+The [capture index](reviews/2026-12-27-sweep/INDEX.md) and
+[SHA-256 manifest](reviews/2026-12-27-sweep/SHA256SUMS.txt) cover 254
+files. Issue numbers below refer to SharurTrading/exchange-hours-rs.
+
+- The four Webull equity routes have 813 dated entries. Arca and American
+  each have 231 from 2010 through 2029. BZX has 207 through 2027. IEX
+  has 144 from the August 2016 exchange launch through 2028. The
+  [IEX index](reviews/2026-12-27-sweep/iex/INDEX.md) describes the verbatim
+  alert bodies. November 26, 2027 on BZX lacks exact hours and the historic
+  American crossing facility remains outside the equity envelope (#455).
+- NYSE Trader Update 110000111900 resolves the change from a 16:00 late
+  close to 17:00 on November 23, 2018. The NYSE Group release resolves
+  July 4 in 2028 and 2029. The mourning closures, Nasdaq’s July 3, 2023
+  regular and extended closes, and the Sunday December 6, 2026 overnight
+  starts use dated publications (#418, #448).
+- Shanghai and Borsa İstanbul published their 2027 arrangements (#402,
+  #391). The latter’s earlier shortened sessions have separate auction
+  and matching phases. India’s pre-open change uses the public mirror of
+  circular 74969 with its FAQ (#445). The original ZIP was unavailable.
+  The October 29, 2027 Muhurat hours remain outstanding (#454).
+- Coinbase notice 26-45 covers the New Year 23x5 grid (#388). The CFE
+  circulars establish the two 2012 Sandy closures and Wednesday resumption,
+  with a queue onset still undated (#420). The ICE fixed-income schedule
+  confirms seven further 2027 closures. The two December eve timetables
+  need final confirmation (#453).
+- CME’s technical notice leaves the January 23, 2027 Saturday break
+  unchanged (#446). HKFE after-hours extensions remain conditional (#456).
+  The B3 December 23 series corroborates the exercise-date sessions
+  already encoded (#419). TMX’s holiday notice agrees with the TSX
+  December 24, 25 and 28 and January 1 arrangements.
+- The OANDA UK captures retain the differing platinum and palladium open.
+  Neither supplies a switch date or later Treasury CFD holiday coverage
+  (#332). A targeted check does not renew the entire ledger.
