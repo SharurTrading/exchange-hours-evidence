@@ -12966,7 +12966,7 @@ limits](normal-weeks/oanda-metal-cross-opens-2026-12-22/INDEX.md) are here.
 ## 2026-12-27 UTC — US equity history and operator calendar updates
 
 The [capture index](reviews/2026-12-27-sweep/INDEX.md) and
-[SHA-256 manifest](reviews/2026-12-27-sweep/SHA256SUMS.txt) cover 254
+[SHA-256 manifest](reviews/2026-12-27-sweep/SHA256SUMS.txt) cover 257
 files. Issue numbers below refer to SharurTrading/exchange-hours-rs.
 
 - The four Webull equity routes have 813 dated entries. Arca and American
@@ -12995,6 +12995,13 @@ files. Issue numbers below refer to SharurTrading/exchange-hours-rs.
   The B3 December 23 series corroborates the exercise-date sessions
   already encoded (#419). TMX’s holiday notice agrees with the TSX
   December 24, 25 and 28 and January 1 arrangements.
-- The OANDA UK captures retain the differing platinum and palladium open.
-  Neither supplies a switch date or later Treasury CFD holiday coverage
-  (#332). A targeted check does not renew the entire ledger.
+- UK hours replays on December 8 and 11 narrow the change in the
+  platinum and palladium open to three candidate openings. Only December
+  8 and 9 are uncertain. The December 10 session was underway at 07:14
+  New York time on December 11. Both weekly grids cover 18:05–16:59.
+  The January 18, 2027 evening reopening is explicitly 18:01.
+  The two captures also narrow the Brent and Singapore 30 changes. The
+  October 31 capture still listed Treasury CFDs. Their absence by
+  December 8 establishes neither delisting nor later holiday coverage
+  (#332). The [archive index](reviews/2026-12-27-sweep/oanda/oanda-nov-dec-cdx.json)
+  lists the replay timestamps and operator URL.
