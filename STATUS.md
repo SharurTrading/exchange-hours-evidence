@@ -13005,3 +13005,32 @@ files. Issue numbers below refer to SharurTrading/exchange-hours-rs.
   December 8 establishes neither delisting nor later holiday coverage
   (#332). The [archive index](reviews/2026-12-27-sweep/oanda/oanda-nov-dec-cdx.json)
   lists the replay timestamps and operator URL.
+
+## 2026-12-29 UTC — HKEX securities auctions
+
+[Calendar PR #458](https://github.com/SharurTrading/exchange-hours-rs/pull/458)
+covers the opening and closing auctions. The evidence additions are the
+[closing documents](holidays/raw/equities/hkex/cas-2026-12-29/INDEX.md)
+and the [opening documents](holidays/raw/equities/hkex/pos-2026-12-29/INDEX.md).
+
+- [Changes required](https://github.com/SharurTrading/exchange-hours-rs/pull/458#pullrequestreview-6539236206)
+  at `5f1354728ff3abe00825ed5d1d2787d0f7f5b02d`. The original replacement
+  sessions included the blocked tail before continuous trading. The
+  pre-March 2011 schedule also treated the opening queue as executable.
+  The Current column in HKEX-NEWS-PHASE1 supplies the missing split.
+  The two 2010 captures agree on session text but have different hashes.
+- `e4fa20bd01ba04250c2f857fc7b174cd13a8d967` corrected those phases and
+  their sources. Two documentation checks failed. The inventory lacked the
+  2020-10-19 revision and the evidence check could not read the half-day
+  schedules through a function call.
+- [Passed](https://github.com/SharurTrading/exchange-hours-rs/pull/458#issuecomment-8172005234)
+  at `b6b8c2566a04a50f2b26fa914988498fc1241bd7`, with the explicit
+  schedules and updated inventory. The independent reviewer checked all
+  30 HKEX digests at evidence `8404eb900e2c6f71dc261b9f2c507901a5e3951f`
+  and reproduced 250 closures, 13 earlier half days and 26 replacement
+  sessions. The dates and coverage windows were unchanged.
+  Six public queries agreed at 125,282 instants over 6,574 civil days.
+  The three deliberate changes to the 2016 and 2020 revision dates and
+  half-day order input each failed a targeted test. The clean worktree
+  passed the full verification, including 1,585 nextests, five doctests
+  and 4,022 document checks. No unresolved findings remained.
